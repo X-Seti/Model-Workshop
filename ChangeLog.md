@@ -1,4 +1,6 @@
-#this belongs in root /ChangeLog.md - Version: 1
+#this belongs in root /ChangeLog.md - Version: 2
+
+- Dec 25 2026 - Shared files matched to IMG Factory 1.6: 24 updated, 2 added.
 
 ## July 2026 — Native QToolBar ribbon rebuild + 4-Pane View
 
